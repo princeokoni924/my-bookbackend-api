@@ -1,0 +1,42 @@
+{
+  "name": "book-api",
+  "version": "1.0.0",
+  "description": "The Books Dashboard is a full-stack web application designed to allow admins to create, manage, and organize a list of books. The application demonstrates best practices in modern web development, including a GraphQL API backend, a React SPA frontend, authentication and authorization with Auth0.",
+  "main": "server.js",
+  "scripts": {
+    "start": "ts-node src/main.ts",
+    "start:dev": "ts-node src/main.ts"
+  },
+  "author": "prince okon",
+  "license": "ISC",
+  "dependencies": {
+    "@nestjs/apollo": "^13.2.3",
+    "@nestjs/common": "^11.1.11",
+    "@nestjs/config": "^4.0.2",
+    "@nestjs/core": "^11.1.11",
+    "@nestjs/graphql": "^13.2.3",
+    "@nestjs/passport": "^11.0.5",
+    "@nestjs/platform-express": "^11.1.11",
+    "@nestjs/typeorm": "^11.0.0",
+    "@types/passport-jwt": "^4.0.1",
+    "class-transformer": "^0.5.1",
+    "class-validator": "^0.14.3",
+    "graphql": "^16.12.0",
+    "joi": "^18.0.2",
+    "jwks-rsa": "^3.2.0",
+    "mysql2": "^3.16.0",
+    "passport": "^0.7.0",
+    "passport-jwt": "^4.0.1",
+    "reflect-metadata": "^0.2.2",
+    "rxjs": "^7.8.2",
+    "sqlite": "^5.1.1",
+    "sqlite3": "^5.1.7",
+    "typeorm": "^0.3.28"
+  },
+  "devDependencies": {
+    "@types/joi": "^17.2.2",
+    "@types/node": "^25.0.3",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
