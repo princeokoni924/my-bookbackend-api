@@ -16,9 +16,8 @@ enableImplicitConversion:true
       transform: true,
     }),
   );
-
  app.enableCors({
-    origin: process.env.URL!,
+    origin: process.env.FRONTEND_URL || 'https://book-dashboard-okonize.netlify.app',
     methods: ['GET', 'POST', 'PUT', 'DELETE', 'OPTIONS'],
     allowedHeaders: ['Content-Type', 'Authorization'],
     credentials: true,
