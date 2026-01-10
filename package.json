@@ -11,8 +11,9 @@
   "author": "prince okon",
   "license": "ISC",
   "dependencies": {
-    "@nestjs/cli": "^10.0.0",
+    "@as-integrations/express5": "^1.1.2",
     "@nestjs/apollo": "^13.2.3",
+    "@nestjs/cli": "^10.0.0",
     "@nestjs/common": "^11.1.11",
     "@nestjs/config": "^4.0.2",
     "@nestjs/core": "^11.1.11",
