@@ -1,0 +1,1 @@
+{"version":3,"file":"authConfig.js","sourceRoot":"","sources":["../../src/config/authConfig.ts"],"names":[],"mappings":";;AAAA,2CAA4C;AAE5C,kBAAe,IAAA,mBAAU,EAAC,KAAK,EAAE,GAAE,EAAE,CAAA,CAAC;IACrC,MAAM,EAAE,OAAO,CAAC,GAAG,CAAC,sBAAsB;IAC1C,MAAM,EAAE,OAAO,CAAC,GAAG,CAAC,cAAc;CAClC,CAAC,CAAC,CAAA"}
