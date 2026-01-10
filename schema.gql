@@ -16,7 +16,6 @@ input CreateBookInput {
 type Mutation {
   createBook(input: CreateBookInput!): Book!
   deleteBook(id: Int!): Boolean!
-  findOne(id: Int!): Boolean!
   updateBook(input: UpdateBookInput!): Book!
 }
 

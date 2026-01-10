@@ -27,7 +27,7 @@ driver: ApolloDriver,
 inject:[ConfigService],
 useFactory:(config:ConfigService)=>({
 autoSchemaFile: join(process.cwd(), 'schema.gql'),
-context: ({ req }) => ({ req }),
+context: ({ req,res }) => ({ req, res }),
  playground:config.get('app.env') !=="production",
 sortSchema: true
 }),

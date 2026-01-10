@@ -18,7 +18,9 @@ enableImplicitConversion:true
   );
 
  app.enableCors({
-    origin: true,
+    origin: 'http://localhost:3000',
+    methods: ['GET', 'POST', 'PUT', 'DELETE', 'OPTIONS'],
+    allowedHeaders: ['Content-Type', 'Authorization'],
     credentials: true,
   });
 
@@ -26,9 +28,6 @@ app.getHttpAdapter().getInstance().set('trust proxy', 1);
  const configService = app.get(ConfigService);
   const port = configService.get<number>('PORT');
   const host = configService.get<string>('HOST');
-
- if (!port) throw new Error('PORT not defined in environment variables');
-  if (!host) throw new Error('HOST not defined in environment variables');
 await app.listen(port!, host!);
 const url = await app.getUrl();
  console.log(`Application is running on: ${await app.getUrl()}`);
