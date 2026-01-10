@@ -4,8 +4,9 @@
   "description": "The Books Dashboard is a full-stack web application designed to allow admins to create, manage, and organize a list of books. The application demonstrates best practices in modern web development, including a GraphQL API backend, a React SPA frontend, authentication and authorization with Auth0.",
   "main": "server.js",
   "scripts": {
-    "start": "ts-node src/main.ts",
-    "start:dev": "ts-node src/main.ts"
+    "start": "node dist/main.js",
+    "start:dev": "nest start --watch",
+    "build": "nest build"
   },
   "author": "prince okon",
   "license": "ISC",
